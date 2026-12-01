@@ -1,5 +1,7 @@
 {% extends "base.html" %}
 
+{% block title %}{{ config.title }} — threat researcher{% endblock %}
+
 {% block content %}
 <div class="container">
   <header class="site-identity">
@@ -41,6 +43,13 @@
     <ul>
       {% for entry in writing_items | sort | reverse %}
       {{ entry | safe }}
+      {% endfor %}
+    </ul>
+
+    <h2>Speaking</h2>
+    <ul>
+      {% for talk in section.extra.talks %}
+      <li><strong>{{ talk.event }}</strong> · {{ talk.date_display }} — {% if talk.url %}<a href="{{ talk.url }}" target="_blank" rel="noopener">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}{% if talk.note %} ({{ talk.note }}){% endif %}</li>
       {% endfor %}
     </ul>
 

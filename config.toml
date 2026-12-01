@@ -1,6 +1,6 @@
 base_url = "https://aleloprete.it"
 title = "Alessandro Lo Prete"
-description = "Threat Detection Engineer"
+description = "Threat researcher at Sysdig working on AI-driven attackers and the security of AI agents."
 default_language = "en"
 compile_sass = true
 generate_feeds = true
